@@ -1,0 +1,12 @@
+{
+  "folders": [
+    {
+      "path": ".",
+    },
+    {
+      "name": "5fish.wiki",
+      "path": "../5fish.wiki",
+    },
+  ],
+  "settings": {},
+}

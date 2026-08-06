@@ -1,0 +1,4 @@
+[submodule "gap"]
+	path = gap
+	url = https://gitlab.globalrecordings.net/glorecnet/grn-application-platform/framework.git
+	branch = feature-capacitor-test
